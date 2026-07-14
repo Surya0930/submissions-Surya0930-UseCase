@@ -1,0 +1,7 @@
+{
+  "name": "submissions-surya0930-usecase",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix flight-status-ui run start"
+  }
+}

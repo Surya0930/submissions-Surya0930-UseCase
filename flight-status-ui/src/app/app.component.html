@@ -1,0 +1,39 @@
+<main class="shell">
+  <section class="panel">
+    <h1>SkyRoute Flight Status</h1>
+    <p>Search a flight number and date to see the latest normalised flight status.</p>
+
+    <form class="controls" (ngSubmit)="search()">
+      <label>
+        Flight number
+        <input [(ngModel)]="flightNumber" name="flightNumber" placeholder="BA123" />
+      </label>
+      <label>
+        Date
+        <input type="date" [(ngModel)]="date" name="date" />
+      </label>
+      <button type="submit">Lookup</button>
+    </form>
+
+    <div *ngIf="isLoading" class="state">Loading flight status…</div>
+    <div *ngIf="errorMessage" class="state error">{{ errorMessage }}</div>
+
+    <article *ngIf="result" class="result-card">
+      <div class="result-heading">
+        <h2>{{ result.flightNumber }} • {{ result.date }}</h2>
+        <span class="badge" [ngClass]="getStatusClass(result.status)">{{ result.status }}</span>
+      </div>
+      <p>{{ result.statusMessage }}</p>
+      <div class="meta-grid">
+        <div><strong>Provider</strong><span>{{ result.provider }}</span></div>
+        <div><strong>Scheduled departure</strong><span>{{ result.scheduledDepartureUtc || '—' }}</span></div>
+        <div><strong>Actual departure</strong><span>{{ result.actualDepartureUtc || '—' }}</span></div>
+        <div><strong>Scheduled arrival</strong><span>{{ result.scheduledArrivalUtc || '—' }}</span></div>
+        <div><strong>Actual arrival</strong><span>{{ result.actualArrivalUtc || '—' }}</span></div>
+        <div *ngIf="result.terminal"><strong>Terminal</strong><span>{{ result.terminal }}</span></div>
+        <div *ngIf="result.gate"><strong>Gate</strong><span>{{ result.gate }}</span></div>
+        <div *ngIf="result.delayReason"><strong>Delay reason</strong><span>{{ result.delayReason }}</span></div>
+      </div>
+    </article>
+  </section>
+</main>
