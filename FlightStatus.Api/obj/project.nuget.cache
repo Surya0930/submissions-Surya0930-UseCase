@@ -1,8 +1,61 @@
 {
   "version": 2,
-  "dgSpecHash": "kH9h6UbOdG0=",
+  "dgSpecHash": "PQnDPZkTk60=",
   "success": true,
   "projectFilePath": "C:\\Users\\surya\\Desktop\\submissionsSurya0930UseCase\\submissions-Surya0930-UseCase\\FlightStatus.Api\\FlightStatus.Api.csproj",
-  "expectedPackageFiles": [],
-  "logs": []
+  "expectedPackageFiles": [
+    "C:\\Users\\surya\\.nuget\\packages\\google.protobuf\\3.19.4\\google.protobuf.3.19.4.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\grpc.core.api\\2.43.0\\grpc.core.api.2.43.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\grpc.net.client\\2.43.0\\grpc.net.client.2.43.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\grpc.net.common\\2.43.0\\grpc.net.common.2.43.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\microsoft.aspnetcore.http.features\\2.1.1\\microsoft.aspnetcore.http.features.2.1.1.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\opentelemetry\\1.5.0\\opentelemetry.1.5.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\opentelemetry.api\\1.5.0\\opentelemetry.api.1.5.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\opentelemetry.api.providerbuilderextensions\\1.5.0\\opentelemetry.api.providerbuilderextensions.1.5.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\opentelemetry.exporter.console\\1.5.0\\opentelemetry.exporter.console.1.5.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\opentelemetry.exporter.opentelemetryprotocol\\1.5.0\\opentelemetry.exporter.opentelemetryprotocol.1.5.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\opentelemetry.extensions.hosting\\1.5.0\\opentelemetry.extensions.hosting.1.5.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\opentelemetry.instrumentation.aspnetcore\\1.0.0-rc9\\opentelemetry.instrumentation.aspnetcore.1.0.0-rc9.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\opentelemetry.instrumentation.http\\1.0.0-rc9\\opentelemetry.instrumentation.http.1.0.0-rc9.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\prometheus-net\\7.0.0\\prometheus-net.7.0.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\prometheus-net.aspnetcore\\7.0.0\\prometheus-net.aspnetcore.7.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'OpenTelemetry.Api' 1.5.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g94r-2vxg-569j",
+      "projectPath": "C:\\Users\\surya\\Desktop\\submissionsSurya0930UseCase\\submissions-Surya0930-UseCase\\FlightStatus.Api\\FlightStatus.Api.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\surya\\Desktop\\submissionsSurya0930UseCase\\submissions-Surya0930-UseCase\\FlightStatus.Api\\FlightStatus.Api.csproj",
+      "libraryId": "OpenTelemetry.Api",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'OpenTelemetry.Instrumentation.AspNetCore' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f",
+      "projectPath": "C:\\Users\\surya\\Desktop\\submissionsSurya0930UseCase\\submissions-Surya0930-UseCase\\FlightStatus.Api\\FlightStatus.Api.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\surya\\Desktop\\submissionsSurya0930UseCase\\submissions-Surya0930-UseCase\\FlightStatus.Api\\FlightStatus.Api.csproj",
+      "libraryId": "OpenTelemetry.Instrumentation.AspNetCore",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'OpenTelemetry.Instrumentation.Http' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f",
+      "projectPath": "C:\\Users\\surya\\Desktop\\submissionsSurya0930UseCase\\submissions-Surya0930-UseCase\\FlightStatus.Api\\FlightStatus.Api.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\surya\\Desktop\\submissionsSurya0930UseCase\\submissions-Surya0930-UseCase\\FlightStatus.Api\\FlightStatus.Api.csproj",
+      "libraryId": "OpenTelemetry.Instrumentation.Http",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }

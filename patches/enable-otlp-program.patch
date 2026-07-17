@@ -1,0 +1,31 @@
+*** Begin Patch
+*** Update File: FlightStatus.Api/Program.cs
+@@
+ using Microsoft.AspNetCore.Diagnostics.HealthChecks;
+ using Microsoft.Extensions.Diagnostics.HealthChecks;
++using OpenTelemetry.Resources;
++using OpenTelemetry.Trace;
++using OpenTelemetry.Metrics;
+@@
+ builder.Services.AddLogging();
+ builder.Services.AddHealthChecks();
++// OpenTelemetry tracing and metrics (OTLP + Console exporter)
++var otlpEndpoint = builder.Configuration.GetValue<string>("OTLP:Endpoint") ?? "http://localhost:4317";
++builder.Services.AddOpenTelemetryTracing(b =>
++{
++    b.SetResourceBuilder(ResourceBuilder.CreateDefault().AddService("FlightStatus.Api"))
++     .AddAspNetCoreInstrumentation()
++     .AddHttpClientInstrumentation()
++     .AddConsoleExporter()
++     .AddOtlpExporter(o => o.Endpoint = new Uri(otlpEndpoint));
++});
++
++builder.Services.AddOpenTelemetryMetrics(b =>
++{
++    b.SetResourceBuilder(ResourceBuilder.CreateDefault().AddService("FlightStatus.Api"))
++     .AddAspNetCoreInstrumentation()
++     .AddHttpClientInstrumentation()
++     .AddConsoleExporter()
++     .AddOtlpExporter(o => o.Endpoint = new Uri(otlpEndpoint));
++});
+*** End Patch
