@@ -1,10 +1,13 @@
-# AI Prompts Log
+# AI Prompt Log
 
-1. Prompt: "Create a .NET Minimal API solution with a flight status endpoint and xUnit tests for provider selection and normalisation."
-   - Outcome: Scaffolded the backend solution, service, providers, and unit tests.
+1. Prompt: "Create a .NET Minimal API solution for flight status lookup with provider abstraction and a unified result model."
+   - Outcome: Scaffolded the backend service, provider contracts, and initial DTOs.
 
-2. Prompt: "Build a simple Angular UI that calls the flight status endpoint and shows a result card with colour-coded statuses."
-   - Outcome: Implemented the search form and result card experience.
+2. Prompt: "Implement an Angular UI that queries the backend and renders flight status results with accessible visual states."
+   - Outcome: Added a search form and result card experience for the frontend.
 
-3. Prompt: "Help resolve the build issues caused by Swagger usage and support the local API startup."
-   - Outcome: Removed unsupported Swagger dependencies and verified the backend runs.
+3. Prompt: "Resolve local startup issues by removing unsupported Swagger dependencies and validating the API endpoint flow."
+   - Outcome: Confirmed the API could start locally and serve the flight status endpoint.
+
+4. Prompt: "Tighten the solution for production-readiness by adding health checks, request logging, and broader regression tests."
+   - Outcome: Added integration tests, health endpoints, and operational logging for the API.
