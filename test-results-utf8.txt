@@ -1,0 +1,98 @@
+﻿  Determining projects to restore...
+C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\FlightStatus.Api.csproj : warning NU1902: Package 'OpenTelemetry.Api' 1.5.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g94r-2vxg-569j [C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj]
+C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj : warning NU1902: Package 'OpenTelemetry.Api' 1.5.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g94r-2vxg-569j
+C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.AspNetCore' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\FlightStatus.Api.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.AspNetCore' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f [C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj]
+C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.Http' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\FlightStatus.Api.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.Http' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f [C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj]
+  All projects are up-to-date for restore.
+C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj : warning NU1902: Package 'OpenTelemetry.Api' 1.5.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g94r-2vxg-569j
+C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.AspNetCore' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.Http' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\FlightStatus.Api.csproj : warning NU1902: Package 'OpenTelemetry.Api' 1.5.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g94r-2vxg-569j
+C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\FlightStatus.Api.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.AspNetCore' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\FlightStatus.Api.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.Http' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+  FlightStatus.Api -> C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\bin\Release\net10.0\FlightStatus.Api.dll
+  FlightStatus.Tests -> C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\bin\Release\net10.0\FlightStatus.Tests.dll
+Test run for C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\bin\Release\net10.0\FlightStatus.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+dotnet : [xUnit.net 00:00:00.65]     FlightStatus.Tests.FlightStatusApiIntegrat
+ionTests.ReturnsBadRequestWhenFlightNumberIsMissing [FAIL]
+At line:1 char:1
++ dotnet test FlightStatus.Tests\FlightStatus.Tests.csproj --configurat ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([xUnit.net 00:0...sMissing [FAIL] 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[xUnit.net 00:00:00.66]     FlightStatus.Tests.FlightStatusApiIntegrationTests.
+HealthCheckEndpointReturnsHealthyStatus [FAIL]
+[xUnit.net 00:00:00.67]     
+FlightStatus.Tests.FlightStatusApiIntegrationTests.HealthEndpointReturnsOk 
+[FAIL]
+  Failed FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenFlightNumberIsMissing [465 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: BadRequest
+Actual:   InternalServerError
+  Stack Trace:
+     at FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenFlightNumberIsMissing() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs:line 46
+--- End of stack trace from previous location ---
+  Failed FlightStatus.Tests.FlightStatusApiIntegrationTests.HealthCheckEndpointReturnsHealthyStatus [11 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: OK
+Actual:   InternalServerError
+  Stack Trace:
+     at FlightStatus.Tests.FlightStatusApiIntegrationTests.HealthCheckEndpointReturnsHealthyStatus() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs:line 34
+--- End of stack trace from previous location ---
+  Failed FlightStatus.Tests.FlightStatusApiIntegrationTests.HealthEndpointReturnsOk [9 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: OK
+Actual:   InternalServerError
+  Stack Trace:
+     at FlightStatus.Tests.FlightStatusApiIntegrationTests.HealthEndpointReturnsOk() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs:line 22
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:00.71]     FlightStatus.Tests.FlightStatusApiIntegrationTests.
+ReturnsFlightStatusForKnownFlight [FAIL]
+[xUnit.net 00:00:00.71]     FlightStatus.Tests.FlightStatusApiIntegrationTests.
+ReturnsBadRequestWhenDateIsInvalid [FAIL]
+[xUnit.net 00:00:00.71]     FlightStatus.Tests.FlightStatusApiIntegrationTests.
+TrimsAndNormalizesFlightNumberForLookup [FAIL]
+[xUnit.net 00:00:00.71]     FlightStatus.Tests.FlightStatusApiIntegrationTests.
+ReturnsBadRequestWhenDateIsMissing [FAIL]
+  Failed FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsFlightStatusForKnownFlight [6 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: OK
+Actual:   InternalServerError
+  Stack Trace:
+     at FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsFlightStatusForKnownFlight() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs:line 96
+--- End of stack trace from previous location ---
+  Failed FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenDateIsInvalid [14 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: BadRequest
+Actual:   InternalServerError
+  Stack Trace:
+     at FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenDateIsInvalid() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs:line 70
+--- End of stack trace from previous location ---
+  Failed FlightStatus.Tests.FlightStatusApiIntegrationTests.TrimsAndNormalizesFlightNumberForLookup [7 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: OK
+Actual:   InternalServerError
+  Stack Trace:
+     at FlightStatus.Tests.FlightStatusApiIntegrationTests.TrimsAndNormalizesFlightNumberForLookup() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs:line 82
+--- End of stack trace from previous location ---
+  Failed FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenDateIsMissing [9 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: BadRequest
+Actual:   InternalServerError
+  Stack Trace:
+     at FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenDateIsMissing() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs:line 58
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     7, Passed:     6, Skipped:     0, Total:    13, Duration: 539 ms - FlightStatus.Tests.dll (net10.0)

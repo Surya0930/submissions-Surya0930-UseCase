@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FlightStatus.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+300485b6bd85ee42d6f8fdcf37a0b64c56147edf")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4e3540ab659af31452da0da53654ce8f4f0fe4d2")]
 [assembly: System.Reflection.AssemblyProductAttribute("FlightStatus.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FlightStatus.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

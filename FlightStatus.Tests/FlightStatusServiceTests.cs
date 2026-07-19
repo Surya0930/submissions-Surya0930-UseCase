@@ -1,11 +1,14 @@
 using FlightStatus.Api.Models;
 using FlightStatus.Api.Providers;
+using Microsoft.Extensions.Caching.Memory;
 using Microsoft.Extensions.Logging.Abstractions;
 
 namespace FlightStatus.Tests;
 
 public class FlightStatusServiceTests
 {
+    private static readonly IMemoryCache MemoryCache = new MemoryCache(new MemoryCacheOptions());
+
     [Fact]
     public async Task PrefersTheProviderWithTheLatestLastUpdatedTimestamp()
     {
@@ -29,7 +32,7 @@ public class FlightStatusServiceTests
             })
         };
 
-        var service = new FlightStatusService(providers, NullLogger<FlightStatusService>.Instance);
+        var service = new FlightStatusService(providers, NullLogger<FlightStatusService>.Instance, MemoryCache);
 
         var result = await service.GetStatusAsync("BA123", new DateOnly(2026, 7, 14));
 
@@ -46,7 +49,7 @@ public class FlightStatusServiceTests
             new StubProvider("QuickFlight", null)
         };
 
-        var service = new FlightStatusService(providers, NullLogger<FlightStatusService>.Instance);
+        var service = new FlightStatusService(providers, NullLogger<FlightStatusService>.Instance, MemoryCache);
 
         var result = await service.GetStatusAsync("ZZ999", new DateOnly(2026, 7, 14));
 
@@ -70,7 +73,7 @@ public class FlightStatusServiceTests
             })
         };
 
-        var service = new FlightStatusService(providers, NullLogger<FlightStatusService>.Instance);
+        var service = new FlightStatusService(providers, NullLogger<FlightStatusService>.Instance, MemoryCache);
 
         var result = await service.GetStatusAsync("AA999", new DateOnly(2026, 7, 14));
 

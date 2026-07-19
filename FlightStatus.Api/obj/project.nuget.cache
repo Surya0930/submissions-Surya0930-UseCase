@@ -1,14 +1,20 @@
 {
   "version": 2,
-  "dgSpecHash": "PQnDPZkTk60=",
+  "dgSpecHash": "DGg5zE6KDyM=",
   "success": true,
   "projectFilePath": "C:\\Users\\surya\\Desktop\\submissionsSurya0930UseCase\\submissions-Surya0930-UseCase\\FlightStatus.Api\\FlightStatus.Api.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\surya\\.nuget\\packages\\fluentvalidation\\11.11.0\\fluentvalidation.11.11.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\fluentvalidation.aspnetcore\\11.3.1\\fluentvalidation.aspnetcore.11.3.1.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\11.11.0\\fluentvalidation.dependencyinjectionextensions.11.11.0.nupkg.sha512",
     "C:\\Users\\surya\\.nuget\\packages\\google.protobuf\\3.19.4\\google.protobuf.3.19.4.nupkg.sha512",
     "C:\\Users\\surya\\.nuget\\packages\\grpc.core.api\\2.43.0\\grpc.core.api.2.43.0.nupkg.sha512",
     "C:\\Users\\surya\\.nuget\\packages\\grpc.net.client\\2.43.0\\grpc.net.client.2.43.0.nupkg.sha512",
     "C:\\Users\\surya\\.nuget\\packages\\grpc.net.common\\2.43.0\\grpc.net.common.2.43.0.nupkg.sha512",
     "C:\\Users\\surya\\.nuget\\packages\\microsoft.aspnetcore.http.features\\2.1.1\\microsoft.aspnetcore.http.features.2.1.1.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\microsoft.extensions.dependencymodel\\7.0.0\\microsoft.extensions.dependencymodel.7.0.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\microsoft.openapi\\1.6.14\\microsoft.openapi.1.6.14.nupkg.sha512",
     "C:\\Users\\surya\\.nuget\\packages\\opentelemetry\\1.5.0\\opentelemetry.1.5.0.nupkg.sha512",
     "C:\\Users\\surya\\.nuget\\packages\\opentelemetry.api\\1.5.0\\opentelemetry.api.1.5.0.nupkg.sha512",
     "C:\\Users\\surya\\.nuget\\packages\\opentelemetry.api.providerbuilderextensions\\1.5.0\\opentelemetry.api.providerbuilderextensions.1.5.0.nupkg.sha512",
@@ -18,7 +24,20 @@
     "C:\\Users\\surya\\.nuget\\packages\\opentelemetry.instrumentation.aspnetcore\\1.0.0-rc9\\opentelemetry.instrumentation.aspnetcore.1.0.0-rc9.nupkg.sha512",
     "C:\\Users\\surya\\.nuget\\packages\\opentelemetry.instrumentation.http\\1.0.0-rc9\\opentelemetry.instrumentation.http.1.0.0-rc9.nupkg.sha512",
     "C:\\Users\\surya\\.nuget\\packages\\prometheus-net\\7.0.0\\prometheus-net.7.0.0.nupkg.sha512",
-    "C:\\Users\\surya\\.nuget\\packages\\prometheus-net.aspnetcore\\7.0.0\\prometheus-net.aspnetcore.7.0.0.nupkg.sha512"
+    "C:\\Users\\surya\\.nuget\\packages\\prometheus-net.aspnetcore\\7.0.0\\prometheus-net.aspnetcore.7.0.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\serilog\\2.12.0\\serilog.2.12.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\serilog.aspnetcore\\7.0.0\\serilog.aspnetcore.7.0.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\serilog.extensions.hosting\\7.0.0\\serilog.extensions.hosting.7.0.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\serilog.extensions.logging\\7.0.0\\serilog.extensions.logging.7.0.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\serilog.formatting.compact\\1.1.0\\serilog.formatting.compact.1.1.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\serilog.settings.configuration\\7.0.0\\serilog.settings.configuration.7.0.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\serilog.sinks.console\\4.1.0\\serilog.sinks.console.4.1.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\serilog.sinks.debug\\2.0.0\\serilog.sinks.debug.2.0.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\serilog.sinks.file\\5.0.0\\serilog.sinks.file.5.0.0.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\swashbuckle.aspnetcore\\6.6.1\\swashbuckle.aspnetcore.6.6.1.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.6.1\\swashbuckle.aspnetcore.swagger.6.6.1.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.6.1\\swashbuckle.aspnetcore.swaggergen.6.6.1.nupkg.sha512",
+    "C:\\Users\\surya\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\6.6.1\\swashbuckle.aspnetcore.swaggerui.6.6.1.nupkg.sha512"
   ],
   "logs": [
     {

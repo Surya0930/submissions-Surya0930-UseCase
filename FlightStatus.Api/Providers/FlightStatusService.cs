@@ -1,4 +1,5 @@
 using FlightStatus.Api.Models;
+using Microsoft.Extensions.Caching.Memory;
 
 namespace FlightStatus.Api.Providers;
 
@@ -11,15 +12,25 @@ public sealed class FlightStatusService : IFlightStatusService
 {
     private readonly IEnumerable<IFlightStatusProvider> _providers;
     private readonly ILogger<FlightStatusService> _logger;
+    private readonly IMemoryCache _memoryCache;
+    private static readonly TimeSpan CacheDuration = TimeSpan.FromMinutes(5);
 
-    public FlightStatusService(IEnumerable<IFlightStatusProvider> providers, ILogger<FlightStatusService> logger)
+    public FlightStatusService(IEnumerable<IFlightStatusProvider> providers, ILogger<FlightStatusService> logger, IMemoryCache memoryCache)
     {
         _providers = providers;
         _logger = logger;
+        _memoryCache = memoryCache;
     }
 
     public async Task<FlightStatusResult> GetStatusAsync(string flightNumber, DateOnly date, CancellationToken cancellationToken = default)
     {
+        var cacheKey = BuildCacheKey(flightNumber, date);
+        if (_memoryCache.TryGetValue(cacheKey, out FlightStatusResult cachedResult))
+        {
+            _logger.LogDebug("Cache hit for flight {FlightNumber} on {Date}", flightNumber, date);
+            return cachedResult;
+        }
+
         var responses = new List<ProviderFlightStatus>();
 
         foreach (var provider in _providers)
@@ -44,6 +55,12 @@ public sealed class FlightStatusService : IFlightStatusService
 
         if (responses.Count == 0)
         {
+            if (_memoryCache.TryGetValue(cacheKey, out cachedResult))
+            {
+                _logger.LogWarning("No providers responded, returning stale cache for {FlightNumber} on {Date}", flightNumber, date);
+                return cachedResult;
+            }
+
             return new FlightStatusResult
             {
                 FlightNumber = flightNumber,
@@ -56,8 +73,18 @@ public sealed class FlightStatusService : IFlightStatusService
         }
 
         var selected = responses.OrderByDescending(r => r.LastUpdatedUtc ?? DateTimeOffset.MinValue).First();
-        return Normalize(selected, flightNumber, date);
+        var result = Normalize(selected, flightNumber, date);
+
+        _memoryCache.Set(cacheKey, result, new MemoryCacheEntryOptions
+        {
+            AbsoluteExpirationRelativeToNow = CacheDuration
+        });
+
+        return result;
     }
+
+    private static string BuildCacheKey(string flightNumber, DateOnly date)
+        => $"flightstatus:{flightNumber}:{date:yyyy-MM-dd}";
 
     private static FlightStatusResult Normalize(ProviderFlightStatus providerStatus, string flightNumber, DateOnly date)
     {

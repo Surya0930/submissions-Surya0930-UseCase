@@ -1,0 +1,196 @@
+Note: The tool simplified the command to `dotnet test FlightStatus.Tests\FlightStatus.Tests.csproj --configuration Release --filter "FullyQualifiedName~FlightStatusApiIntegrationTests" --logger "console;verbosity=normal"` (terminal ID=54277e63-9e8b-42f3-b508-8306f6b53651). This is the output of running that command instead:
+Restore succeeded with 6 warning(s) in 0.9s
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\FlightStatus.Api.csproj : warning NU1902: Package 'OpenTelemetry.Api' 1.5.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g94r-2vxg-569j
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\FlightStatus.Api.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.AspNetCore' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\FlightStatus.Api.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.Http' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj : warning NU1902: Package 'OpenTelemetry.Api' 1.5.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g94r-2vxg-569j
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.AspNetCore' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.Http' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+  FlightStatus.Api net10.0 succeeded with 3 warning(s) (0.3s) → FlightStatus.Api\bin\Release\net10.0\FlightStatus.Api.dll
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\FlightStatus.Api.csproj : warning NU1902: Package 'OpenTelemetry.Api' 1.5.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g94r-2vxg-569j
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\FlightStatus.Api.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.AspNetCore' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\FlightStatus.Api.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.Http' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+  FlightStatus.Tests net10.0 succeeded with 3 warning(s) (0.5s) → FlightStatus.Tests\bin\Release\net10.0\FlightStatus.Tests.dll
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj : warning NU1902: Package 'OpenTelemetry.Api' 1.5.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-g94r-2vxg-569j
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.AspNetCore' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatus.Tests.csproj : warning NU1902: Package 'OpenTelemetry.Instrumentation.Http' 1.0.0-rc9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-vh2m-22xx-q94f
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.9)
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.9)
+[xUnit.net 00:00:00.09]   Discovering: FlightStatus.Tests
+[xUnit.net 00:00:00.09]   Discovering: FlightStatus.Tests
+[xUnit.net 00:00:00.14]   Discovered:  FlightStatus.Tests
+[xUnit.net 00:00:00.14]   Discovered:  FlightStatus.Tests
+[xUnit.net 00:00:00.16]   Starting:    FlightStatus.Tests
+[xUnit.net 00:00:00.16]   Starting:    FlightStatus.Tests
+[01:11:56 WRN] Failed to determine the https port for redirect.
+[01:11:56 WRN] Failed to determine the https port for redirect.
+[01:11:56 WRN] Failed to determine the https port for redirect.
+[01:11:56 WRN] Failed to determine the https port for redirect.
+[01:11:56 INF] AeroTrack returned no usable status for  on 07/14/2026
+[01:11:56 INF] AeroTrack returned no usable status for  on 07/14/2026
+[01:11:56 INF] AeroTrack returned no usable status for  on 07/14/2026
+[01:11:56 INF] AeroTrack returned no usable status for  on 07/14/2026
+[01:11:56 INF] QuickFlight returned no usable status for  on 07/14/2026
+[01:11:56 INF] QuickFlight returned no usable status for  on 07/14/2026
+[01:11:56 INF] QuickFlight returned no usable status for  on 07/14/2026
+[01:11:56 INF] QuickFlight returned no usable status for  on 07/14/2026
+[xUnit.net 00:00:00.58]     FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenFlightNumberIsMissing [FAIL]
+[xUnit.net 00:00:00.58]     FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenFlightNumberIsMissing [FAIL]
+[xUnit.net 00:00:00.58]       Assert.Equal() Failure: Values differ
+[xUnit.net 00:00:00.58]       Assert.Equal() Failure: Values differ
+[xUnit.net 00:00:00.58]       Expected: BadRequest
+[xUnit.net 00:00:00.58]       Expected: BadRequest
+[xUnit.net 00:00:00.58]       Actual:   OK
+[xUnit.net 00:00:00.58]       Actual:   OK
+[xUnit.net 00:00:00.58]       Stack Trace:
+[xUnit.net 00:00:00.58]       Stack Trace:
+[xUnit.net 00:00:00.59]         C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs(46,0): at FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenFlightNumberIsMissing()
+[xUnit.net 00:00:00.59]         C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs(46,0): at FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenFlightNumberIsMissing()
+[xUnit.net 00:00:00.59]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:00.59]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:00.63]     FlightStatus.Tests.FlightStatusApiIntegrationTests.TrimsAndNormalizesFlightNumberForLookup [FAIL]
+[xUnit.net 00:00:00.63]     FlightStatus.Tests.FlightStatusApiIntegrationTests.TrimsAndNormalizesFlightNumberForLookup [FAIL]
+[xUnit.net 00:00:00.63]       Assert.Equal() Failure: Values differ
+[xUnit.net 00:00:00.63]       Assert.Equal() Failure: Values differ
+[xUnit.net 00:00:00.63]       Expected: OK
+[xUnit.net 00:00:00.63]       Expected: OK
+[xUnit.net 00:00:00.63]       Actual:   BadRequest
+[xUnit.net 00:00:00.63]       Actual:   BadRequest
+[xUnit.net 00:00:00.63]       Stack Trace:
+[xUnit.net 00:00:00.63]       Stack Trace:
+[xUnit.net 00:00:00.63]         C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs(82,0): at FlightStatus.Tests.FlightStatusApiIntegrationTests.TrimsAndNormalizesFlightNumberForLookup()
+[xUnit.net 00:00:00.63]         C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs(82,0): at FlightStatus.Tests.FlightStatusApiIntegrationTests.TrimsAndNormalizesFlightNumberForLookup()
+[xUnit.net 00:00:00.63]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:00.63]         --- End of stack trace from previous location ---
+[01:11:56 ERR] An unhandled exception has occurred while executing the request.
+[01:11:56 ERR] An unhandled exception has occurred while executing the request.
+System.FormatException: String '' was not recognized as a valid DateOnly.
+System.FormatException: String '' was not recognized as a valid DateOnly.
+   at System.DateOnly.ThrowOnError(ParseFailureKind result, ReadOnlySpan`1 s)
+   at System.DateOnly.ThrowOnError(ParseFailureKind result, ReadOnlySpan`1 s)
+   at System.DateOnly.ParseExact(String s, String format, IFormatProvider provider, DateTimeStyles style)
+   at System.DateOnly.ParseExact(String s, String format, IFormatProvider provider, DateTimeStyles style)
+   at Program.<>c.<<<Main>$>b__0_8>d.MoveNext() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\Program.cs:line 150
+   at Program.<>c.<<<Main>$>b__0_8>d.MoveNext() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\Program.cs:line 150
+--- End of stack trace from previous location ---
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[01:11:56 ERR] An unhandled exception has occurred while executing the request.
+[01:11:56 ERR] An unhandled exception has occurred while executing the request.
+System.FormatException: String '' was not recognized as a valid DateOnly.
+System.FormatException: String '' was not recognized as a valid DateOnly.
+   at System.DateOnly.ThrowOnError(ParseFailureKind result, ReadOnlySpan`1 s)
+   at System.DateOnly.ThrowOnError(ParseFailureKind result, ReadOnlySpan`1 s)
+   at System.DateOnly.ParseExact(String s, String format, IFormatProvider provider, DateTimeStyles style)
+   at System.DateOnly.ParseExact(String s, String format, IFormatProvider provider, DateTimeStyles style)
+   at Program.<>c.<<<Main>$>b__0_8>d.MoveNext() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\Program.cs:line 150
+   at Program.<>c.<<<Main>$>b__0_8>d.MoveNext() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Api\Program.cs:line 150
+--- End of stack trace from previous location ---
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[xUnit.net 00:00:00.65]     FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenDateIsMissing [FAIL]
+[xUnit.net 00:00:00.65]       Assert.Equal() Failure: Values differ
+[xUnit.net 00:00:00.65]       Assert.Equal() Failure: Values differ
+[xUnit.net 00:00:00.65]     FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenDateIsMissing [FAIL]
+[xUnit.net 00:00:00.65]       Expected: BadRequest
+[xUnit.net 00:00:00.65]       Expected: BadRequest
+[xUnit.net 00:00:00.65]       Actual:   InternalServerError
+[xUnit.net 00:00:00.65]       Actual:   InternalServerError
+[xUnit.net 00:00:00.65]       Stack Trace:
+[xUnit.net 00:00:00.65]       Stack Trace:
+[xUnit.net 00:00:00.65]         C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs(58,0): at FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenDateIsMissing()
+[xUnit.net 00:00:00.65]         C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs(58,0): at FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenDateIsMissing()
+[xUnit.net 00:00:00.65]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:00.65]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:00.65]   Finished:    FlightStatus.Tests
+[xUnit.net 00:00:00.65]   Finished:    FlightStatus.Tests
+  Failed FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenFlightNumberIsMissing [377 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: BadRequest
+Actual:   OK
+  Stack Trace:
+     at FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenFlightNumberIsMissing() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs:line 46
+--- End of stack trace from previous location ---
+  Passed FlightStatus.Tests.FlightStatusApiIntegrationTests.HealthCheckEndpointReturnsHealthyStatus [14 ms]
+  Passed FlightStatus.Tests.FlightStatusApiIntegrationTests.HealthEndpointReturnsOk [3 ms]
+  Passed FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsFlightStatusForKnownFlight [15 ms]
+  Passed FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenDateIsInvalid [7 ms]
+  Failed FlightStatus.Tests.FlightStatusApiIntegrationTests.TrimsAndNormalizesFlightNumberForLookup [3 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: OK
+Actual:   BadRequest
+  Stack Trace:
+     at FlightStatus.Tests.FlightStatusApiIntegrationTests.TrimsAndNormalizesFlightNumberForLookup() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs:line 82
+--- End of stack trace from previous location ---
+  Failed FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenDateIsMissing [16 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: BadRequest
+Actual:   InternalServerError
+  Stack Trace:
+     at FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenDateIsMissing() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs:line 58
+--- End of stack trace from previous location ---
+
+Test Run Failed.
+Total tests: 7
+     Passed: 4
+     Failed: 3
+ Total time: 1.3042 Seconds
+  FlightStatus.Tests test net10.0 failed with 3 error(s) (1.6s)
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs(46): error TESTERROR: 
+      FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenFl
+      ightNumberIsMissing (377ms): Error Message: Assert.Equal() Failure: Values
+       differ
+      Expected: BadRequest
+      Actual:   OK
+      Stack Trace:
+         at FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequest
+      WhenFlightNumberIsMissing() in C:\Users\surya\Desktop\submissionsSurya0930
+      UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIn
+      tegrationTests.cs:line 46
+      --- End of stack trace from previous location ---
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs(82): error TESTERROR: 
+      FlightStatus.Tests.FlightStatusApiIntegrationTests.TrimsAndNormalizesFligh
+      tNumberForLookup (3ms): Error Message: Assert.Equal() Failure: Values diff
+      er
+      Expected: OK
+      Actual:   BadRequest
+      Stack Trace:
+         at FlightStatus.Tests.FlightStatusApiIntegrationTests.TrimsAndNormalize
+      sFlightNumberForLookup() in C:\Users\surya\Desktop\submissionsSurya0930Use
+      Case\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiInteg
+      rationTests.cs:line 82
+      --- End of stack trace from previous location ---
+    C:\Users\surya\Desktop\submissionsSurya0930UseCase\submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegrationTests.cs(58): error TESTERROR: 
+      FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequestWhenDa
+      teIsMissing (16ms): Error Message: Assert.Equal() Failure: Values differ
+      Expected: BadRequest
+      Actual:   InternalServerError
+      Stack Trace:
+         at FlightStatus.Tests.FlightStatusApiIntegrationTests.ReturnsBadRequest
+      WhenDateIsMissing() in C:\Users\surya\Desktop\submissionsSurya0930UseCase\
+      submissions-Surya0930-UseCase\FlightStatus.Tests\FlightStatusApiIntegratio
+      nTests.cs:line 58
+      --- End of stack trace from previous location ---
+
+Test summary: total: 7, failed: 3, succeeded: 4, skipped: 0, duration: 1.5s
+Build failed with 3 error(s) and 12 warning(s) in 3.8s
+
+Command exited with code 1
