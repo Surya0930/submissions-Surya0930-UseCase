@@ -22,3 +22,5 @@ jobs:
         run: dotnet build FlightStatus.Api/FlightStatus.Api.csproj --configuration Release --no-restore
       - name: Test
         run: dotnet test FlightStatus.Tests/FlightStatus.Tests.csproj --configuration Release --no-build --verbosity normal
+      - name: Build Docker image
+        run: docker build -f Dockerfile -t flightstatus-api .

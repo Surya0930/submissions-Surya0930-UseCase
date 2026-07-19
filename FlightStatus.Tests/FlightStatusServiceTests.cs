@@ -7,7 +7,7 @@ namespace FlightStatus.Tests;
 
 public class FlightStatusServiceTests
 {
-    private static readonly IMemoryCache MemoryCache = new MemoryCache(new MemoryCacheOptions());
+    private static IFlightStatusCache CreateCache() => new FlightStatusCache(new MemoryCache(new MemoryCacheOptions()));
 
     [Fact]
     public async Task PrefersTheProviderWithTheLatestLastUpdatedTimestamp()
@@ -32,7 +32,7 @@ public class FlightStatusServiceTests
             })
         };
 
-        var service = new FlightStatusService(providers, NullLogger<FlightStatusService>.Instance, MemoryCache);
+        var service = new FlightStatusService(providers, NullLogger<FlightStatusService>.Instance, CreateCache());
 
         var result = await service.GetStatusAsync("BA123", new DateOnly(2026, 7, 14));
 
@@ -49,13 +49,42 @@ public class FlightStatusServiceTests
             new StubProvider("QuickFlight", null)
         };
 
-        var service = new FlightStatusService(providers, NullLogger<FlightStatusService>.Instance, MemoryCache);
+        var service = new FlightStatusService(providers, NullLogger<FlightStatusService>.Instance, CreateCache());
 
         var result = await service.GetStatusAsync("ZZ999", new DateOnly(2026, 7, 14));
 
         Assert.Equal(UnifiedFlightStatus.Unknown, result.Status);
         Assert.Equal("None", result.Provider);
         Assert.Equal("No providers returned a usable status.", result.StatusMessage);
+    }
+
+    [Fact]
+    public async Task ReturnsCachedResultWhenProvidersAreUnavailable()
+    {
+        var cache = CreateCache();
+        cache.Set("BA123", new DateOnly(2026, 7, 14), new FlightStatusResult
+        {
+            FlightNumber = "BA123",
+            Date = "2026-07-14",
+            Status = UnifiedFlightStatus.OnTime,
+            StatusMessage = "Cached result",
+            Provider = "CachedProvider",
+            LastUpdatedUtc = new DateTimeOffset(2026, 7, 14, 10, 0, 0, TimeSpan.Zero)
+        });
+
+        var providers = new IFlightStatusProvider[]
+        {
+            new StubProvider("AeroTrack", null),
+            new StubProvider("QuickFlight", null)
+        };
+
+        var service = new FlightStatusService(providers, NullLogger<FlightStatusService>.Instance, cache);
+
+        var result = await service.GetStatusAsync("BA123", new DateOnly(2026, 7, 14));
+
+        Assert.Equal(UnifiedFlightStatus.OnTime, result.Status);
+        Assert.Equal("CachedProvider", result.Provider);
+        Assert.Equal("Cached result", result.StatusMessage);
     }
 
     [Fact]
@@ -73,7 +102,7 @@ public class FlightStatusServiceTests
             })
         };
 
-        var service = new FlightStatusService(providers, NullLogger<FlightStatusService>.Instance, MemoryCache);
+        var service = new FlightStatusService(providers, NullLogger<FlightStatusService>.Instance, CreateCache());
 
         var result = await service.GetStatusAsync("AA999", new DateOnly(2026, 7, 14));
 

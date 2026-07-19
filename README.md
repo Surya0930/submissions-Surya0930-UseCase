@@ -24,8 +24,43 @@ This submission contains a full-stack flight status demo with:
    - `npm start`
 3. Open `http://localhost:4200`.
 
+## API contract
+- GET `/flights/status?flightNumber={code}&date={yyyy-MM-dd}`
+- Requires HTTP header `X-Api-Key: demo-api-key`
+- Returns 401 when the API key is missing or invalid
+- Returns 400 for missing/invalid `flightNumber` or `date`
+
+## Health and metrics
+- GET `/health` returns a simple liveness response
+- GET `/healthz` returns health check status
+- GET `/metrics` returns Prometheus metrics
+
+## Swagger UI
+- Swagger UI is available at `http://localhost:5000`
+- The OpenAPI document includes an API key security definition for `X-Api-Key`
+
+## Configuration
+- The sample API key is configured in `FlightStatus.Api/appsettings.json` as `demo-api-key`
+- For production, override the API key using an environment variable: `ApiKey`
+- OpenTelemetry OTLP exporter endpoint is configured under `OpenTelemetry:Otlp:Endpoint`
+
+## Docker
+- Build the API container:
+  - `docker build -f Dockerfile -t flightstatus-api .`
+- Run the API container:
+  - `docker run -e ApiKey=demo-api-key -p 5000:80 flightstatus-api`
+
 ## Test locally
 - `dotnet test FlightStatus.Tests/FlightStatus.Tests.csproj`
 
 ## Copilot usage
 Copilot was used to scaffold the solution, implement the provider abstraction, write the Angular UI, and help resolve local build issues.
+
+## AI model
+Model used: GitHub Copilot (Raptor mini)
+
+## Persistence
+The backend now persists flight status provider data in a local SQLite database using EF Core. The app seeds sample flight data on first startup.
+
+## Frontend tests
+The Angular UI has component-level test coverage for status lookup success, validation failure, and network error handling.

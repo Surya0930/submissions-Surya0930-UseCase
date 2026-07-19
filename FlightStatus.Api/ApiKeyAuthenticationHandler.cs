@@ -9,15 +9,20 @@ namespace FlightStatus.Api;
 public sealed class ApiKeyAuthenticationHandler : AuthenticationHandler<AuthenticationSchemeOptions>
 {
     private const string ApiKeyHeaderName = "X-Api-Key";
+    private readonly FlightStatusOptions _options;
 
+#pragma warning disable CS0618
     public ApiKeyAuthenticationHandler(
         IOptionsMonitor<AuthenticationSchemeOptions> options,
         ILoggerFactory logger,
         UrlEncoder encoder,
-        ISystemClock clock)
+        ISystemClock clock,
+        IOptionsMonitor<FlightStatusOptions> optionsMonitor)
         : base(options, logger, encoder, clock)
     {
+        _options = optionsMonitor.CurrentValue;
     }
+#pragma warning restore CS0618
 
     protected override Task<AuthenticateResult> HandleAuthenticateAsync()
     {
@@ -27,7 +32,7 @@ public sealed class ApiKeyAuthenticationHandler : AuthenticationHandler<Authenti
         }
 
         var providedApiKey = apiKeyHeaderValues.ToString();
-        var configuredApiKey = Context.RequestServices.GetRequiredService<IConfiguration>().GetValue<string>("ApiKey");
+        var configuredApiKey = _options.ApiKey;
 
         if (string.IsNullOrWhiteSpace(configuredApiKey) || !string.Equals(providedApiKey, configuredApiKey, StringComparison.Ordinal))
         {
